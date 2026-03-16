@@ -2,6 +2,7 @@
 A classic Hangman word-guessing game built in Java, playable entirely in the terminal. Guess the hidden word one letter at a time before the hangman is complete!
 
 📸 Preview
+```
       +---+
       |   |
       O   |
@@ -15,7 +16,7 @@ Tries left: 1
 
 Used letters: [a,e,t]
 Write your letter:
-
+```
 
 Prerequisites
 
