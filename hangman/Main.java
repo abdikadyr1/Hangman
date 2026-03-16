@@ -60,7 +60,6 @@ public class Main {
                 while(gameNotOver){
 
                     System.out.println("THE WORD: " + hiddenWord);
-                    System.out.println("Miss: " + miss);
                     System.out.println("Tries left: " + tries + "\n");
 
                     updateHang(miss);
